@@ -1,1 +1,0 @@
-# Linux systemd MQTT service
