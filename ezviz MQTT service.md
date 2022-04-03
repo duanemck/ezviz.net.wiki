@@ -9,7 +9,7 @@ This library is packaged as two OS specific services
 
 Once the service is installed (see the above OS specific links for details), you will need to setup the appsettings.json file for your environment.
 
-```json
+```jsonc
   "polling": {
     //How often to poll the camera status
     "cameras": 5,
