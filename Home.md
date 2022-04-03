@@ -1,5 +1,3 @@
-# ezviz.net
-
 This project consists of a number of modules
 
 * [A base .NET library that interacts with the the ezviz API](./ezviz.net%20Library)
