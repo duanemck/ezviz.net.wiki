@@ -42,7 +42,7 @@ Once the service is installed (see the above OS specific links for details), you
       // Subscribe to this to get status updates per camera
       "status": "ezviz/stat/{serial}",
       // Subscribe to this to get alarm from the camera
-      "alarm": "ezviz/alarm/{serial}",
+      "alarm": "ezviz/alarm/{serial}/set",
       // Used to track that the camera is online
       "lwt": "ezviz/lwt/{serial}",
       // Send command that are not camera specific
